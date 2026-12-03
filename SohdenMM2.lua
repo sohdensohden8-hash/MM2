@@ -1,1 +1,1 @@
-LocalPlayer:Kick("ตอนนี้มีkeyแล้ว รอหน่อยนะงับ")
+game:GetService("Players").LocalPlayer:Kick("ตอนนี่ มีkey รอใช้อันมีkey")
